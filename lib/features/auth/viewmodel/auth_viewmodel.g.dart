@@ -6,7 +6,7 @@ part of 'auth_viewmodel.dart';
 // RiverpodGenerator
 // **************************************************************************
 
-String _$authViewModelHash() => r'bd8c9fee2dac8e5fd91fac715621fe8949559138';
+String _$authViewModelHash() => r'978b0d0e4fd444fb417ba42793b2bc54a6696a97';
 
 /// See also [AuthViewModel].
 @ProviderFor(AuthViewModel)
